@@ -1,0 +1,94 @@
+{
+  "starter": [
+    {
+      "id": 1,
+      "name": "Galactic Bruschetta",
+      "description": "Toasted sourdough topped with roasted tomatoes, basil oil and a balsamic glaze.",
+      "price": 9.5,
+      "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 2,
+      "name": "Stellar Salad",
+      "description": "Mixed greens, candied pecans, goat cheese and citrus vinaigrette.",
+      "price": 11.0,
+      "image": "https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 3,
+      "name": "Meteorite Carpaccio",
+      "description": "Thinly sliced beef with arugula, shaved parmesan and truffle oil.",
+      "price": 13.5,
+      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "main": [
+    {
+      "id": 4,
+      "name": "Cosmic Steak",
+      "description": "Grilled ribeye served with roasted baby potatoes and a red wine reduction.",
+      "price": 24.0,
+      "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 5,
+      "name": "Nebula Salmon",
+      "description": "Pan-seared salmon with lemon herb butter over charred asparagus.",
+      "price": 22.5,
+      "image": "https://images.unsplash.com/photo-1478145046317-39f10e56b5e9?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 6,
+      "name": "Galaxy Gnocchi",
+      "description": "Handmade potato gnocchi with porcini cream sauce and crispy sage.",
+      "price": 20.0,
+      "image": "https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "dessert": [
+    {
+      "id": 7,
+      "name": "Milky Way Mousse",
+      "description": "Silky chocolate mousse with a crunchy hazelnut topping.",
+      "price": 8.0,
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 8,
+      "name": "Starry Cheesecake",
+      "description": "Vanilla cheesecake with a lavender honey drizzle.",
+      "price": 8.5,
+      "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 9,
+      "name": "Cosmic Crème Brûlée",
+      "description": "Classic custard with a caramelized sugar crust and blueberry compote.",
+      "price": 9.0,
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "drinks": [
+    {
+      "id": 10,
+      "name": "Cosmo Fizz",
+      "description": "A refreshing citrus spritz with sparkling water and fresh mint.",
+      "price": 6.5,
+      "image": "https://images.unsplash.com/photo-1510627498534-cf7e9002facc?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 11,
+      "name": "Aurora Latte",
+      "description": "Creamy espresso latte with a hint of vanilla and cinnamon.",
+      "price": 5.5,
+      "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 12,
+      "name": "Nebula Nectar",
+      "description": "Sparkling elderflower soda with a twist of lime and edible flowers.",
+      "price": 6.0,
+      "image": "https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=800&q=80"
+    }
+  ]
+}
